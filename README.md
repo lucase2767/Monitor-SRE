@@ -49,16 +49,11 @@ streamlit run dashboard.py
 
 ## 📊 Notas sobre o projeto:
 
-Feito usando geração de codigo por agentes de IA dentro do OpenCode CLI. Testando o acrescimo a pipeline junto com o VS code "o IDE padrão que eu uso".
+Programa foi feito com o objetivo de analisar e aprender mais profundamente Machine Learning. Diferente de soluções usando LLMs via API, ML resolve problemas repetitivos mais simples e que necessitam de maio segurança. 
 
-O codigo gerado foi analisado e modificado por mim. Nesse projeto, a geração do log_gen.py não levou a ganhos significativos de tempos, no entanto, pelo menos para um codigo simples como esse, o agente gerou um codigo sem falhas e que, tirando um unico erro "o script salvava o codigo em .txt", funcionou desde a primeira vez.
-
-Sobre a funcionalidade do gerador:
-
-O gerador insere três tipos principais de comportamento suspeito:
+O gerador tambem foi feito para testar o programa, e ele gera um resultado repetitivel, com 5% de falure rate em três tipos principais de comportamento suspeito:
 - **Status 403 repentino**: Tentativas de acesso a áreas restritas (IPs de rede externa).
 - **Alta Latência**: Respostas do servidor levando cerca de 10 segundos.
 - **Picos de Acesso (IP Spike)**: Muitos acessos originados de um único IP em curto intervalo.
 
 ---
-*Projeto desenvolvido para fins educacionais integrando práticas de SRE e Ciência de Dados.*
