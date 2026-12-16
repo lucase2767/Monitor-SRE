@@ -37,6 +37,8 @@ ENV/
 
 # Streamlit
 .streamlit/secrets.toml
+host_metrics.csv
+host_metrics.csv.lock
 
 # OS
 .DS_Store
@@ -45,3 +47,7 @@ Thumbs.db
 # Logs (keep these for demo, uncomment if you want to exclude)
 # access.log
 # access_detected.csv
+container_metrics.csv
+container_metrics.csv.lock
+host_metrics.tmp
+container_metrics.tmp

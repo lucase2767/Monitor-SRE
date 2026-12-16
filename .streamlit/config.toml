@@ -1,5 +1,5 @@
 [theme]
-primaryColor = "#EF553B"
+primaryColor = "#E95420"
 backgroundColor = "#0E1117"
 secondaryBackgroundColor = "#262730"
 textColor = "#FAFAFA"
@@ -7,7 +7,6 @@ font = "sans serif"
 
 [server]
 headless = true
-port = 8501
 
 [browser]
 gatherUsageStats = false
